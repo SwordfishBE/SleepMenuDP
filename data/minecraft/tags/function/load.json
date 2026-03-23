@@ -1,0 +1,7 @@
+{
+ "values": [
+	"vb:sleep/setup",
+	"vb:sleep/bed_detect",
+	"vb:sleep/commands"	
+ ]
+}
