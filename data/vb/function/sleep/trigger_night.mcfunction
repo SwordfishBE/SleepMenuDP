@@ -2,7 +2,7 @@
 # Night = 13000
 
 # Get time
-execute store result score @s SM.time run time query daytime
+execute store result score @s SM.time run time query minecraft:day
 scoreboard players remove @s SM.time 13000
 
 # 2^n count up to night
