@@ -4,4 +4,4 @@ Rewrite of TOLoneWolf's Sleep Menu System for Hypermine SMP, updated for 1.13 sy
 
 [The original reddit post contains instructions for MC 1.9 - 1.12.2](https://www.reddit.com/r/Hypermine/comments/4yegs2/hypermine_19_bed_sleep_menu_system_one_person/)
 
-Updated to 26.1 by SwordFishBE
+Updated to 26.3 by SwordFishBE
